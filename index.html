@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="960" height="360"></canvas>
+    <div class="hud">
+      <div>COINS: <span id="coins">0</span></div>
+      <div class="hud-right">
+        <div>HI <span id="hi">00000</span></div>
+        <div><span id="score">00000</span></div>
+        <button class="sound-btn" id="soundBtn" type="button">SFX: ON</button>
+      </div>
+    </div>
+    <div class="overlay" id="overlay">
+      <div class="title" id="overlayTitle">SUPER RUNNER</div>
+      <div class="sub" id="overlaySub">Space / Up / Tap to Jump &bull; Down to Duck</div>
+      <button class="play-btn" id="playBtn" type="button">START</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
